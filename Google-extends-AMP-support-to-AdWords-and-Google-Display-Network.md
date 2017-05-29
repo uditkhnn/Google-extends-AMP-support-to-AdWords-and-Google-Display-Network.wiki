@@ -1,6 +1,9 @@
 In a latest development, Google announced its intention to use the technology behind Accelerated Mobile Pages (AMP) for AdWords and other profit-generating services. It has been more than a year since AMP was launched for speeding up web pages for mobile displays. At that time, the focus was on news sites but the technology proved to be beneficial for all Google related services. 
 
 ![](http://www.stateofdigital.com/wp-content/uploads/2017/04/googleamp.jpg)
+[Learn Digital Marketing Course & Get Placement](http://www.expert-seo-training-institute.in/Digital-Internet-Marketing-Training-Course.html)
+
+
 
 
 New services added to AMP technology
